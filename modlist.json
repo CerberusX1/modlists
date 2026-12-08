@@ -96,20 +96,20 @@
       "$type": "Links, Wabbajack.Lib",
       "image": "https://raw.githubusercontent.com/CerberusX1/modlists/main/Arcadia%20Everwild_%20Epic%20Mountain%20Realm.webp",
       "readme": "https://github.com/CerberusX1/modlists/blob/main/EverwildREADME.MD",
-      "download": "https://authored-files.wabbajack.org/Arcadia%20Everwild.wabbajack_db4e7c55-2ce0-49be-bab7-640ecd0362a6",
+      "download": "https://authored-files.wabbajack.org/Arcadia%20Everwild.wabbajack_55d444f8-a575-4c99-92bd-c55dbc1d5f6b",
       "machineURL": "Everwild",
       "discordURL": "https://discord.gg/3UaP8ssBSv"
     },
     "download_metadata": {
       "$type": "DownloadMetadata, Wabbajack.Lib",
-      "Hash": "EVywixkKZdE=",
-      "Size": 218837855,
-      "NumberOfArchives": 406,
-      "SizeOfArchives": 81340223603,
-      "NumberOfInstalledFiles": 548021,
-      "SizeOfInstalledFiles": 180759589273
+      "Hash": "gR+RJF5a5OU=",
+      "Size": 218929380,
+      "NumberOfArchives": 415,
+      "SizeOfArchives": 82578079595,
+      "NumberOfInstalledFiles": 549315,
+      "SizeOfInstalledFiles": 182225811251
     },
-    "version": "0.1.0"
+    "version": "0.1.1"
   },
 {
     "$type": "ModListMetadata, Wabbajack.Lib",
